@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Ordalie Study';
+  src: url('https://ordalie.com/fonts/ordalie-study/OrdalieStudy018-Variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ordalie Study';
+  src: url('https://ordalie.com/fonts/ordalie-study/OrdalieStudy018-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
