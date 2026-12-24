@@ -4,18 +4,18 @@ A serif for Ordalie’s titles and editorial pages, designed to sit next to Orda
 
 ## Use
 
-Install both [desktop files](fonts/ttf) and select **Ordalie Study 018**. For the web, serve the two [WOFF2 files](fonts/webfonts) and keep the license with them.
+Install both [desktop files](fonts/ttf) and select **Ordalie Study 019**. For the web, serve the two [WOFF2 files](fonts/webfonts) and keep the license with them.
 
 ```css
 @font-face {
   font-family: 'Ordalie Study';
-  src: url('fonts/webfonts/OrdalieStudy018-Variable.woff2') format('woff2');
+  src: url('fonts/webfonts/OrdalieStudy019-Variable.woff2') format('woff2');
   font-weight: 360 500;
   font-display: swap;
 }
 @font-face {
   font-family: 'Ordalie Study';
-  src: url('fonts/webfonts/OrdalieStudy018-Italic.woff2') format('woff2');
+  src: url('fonts/webfonts/OrdalieStudy019-Italic.woff2') format('woff2');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
@@ -24,16 +24,13 @@ Install both [desktop files](fonts/ttf) and select **Ordalie Study 018**. For th
 
 Start at 400 with normal kerning. Try −0.02em for titles and normal spacing for continuous reading. The upright also includes small caps and an optional Ordalie wordmark in `ss01`. Set the complete word in one text run to use it.
 
-## Rebuild 0.018
+## What changed in 0.019
 
-Use Python 3.13 in a virtual environment.
+- The tail of y, j and J is one continuous stroke into its ball.
+- Diagonals are straight, arches join their stems cleanly, and round letters and figures have even curves.
+- Glyph widths, kerning, vertical metrics and OpenType features are the same as in 0.018, so existing text does not reflow.
 
-```sh
-python -m pip install -r requirements.txt
-python build.py
-```
-
-The build starts with the two 0.017 masters in [source](source). It adjusts the heavier roman joins, refines italic t, x and z, and adds kerning for apostrophes next to I and accented forms. The inputs carry the earlier design work. The script reproduces the final revision from those inputs.
+Version 0.019 was redrawn directly from the 0.018 outlines. The TTF files are its sources. The earlier files and their build script are in the [Git history](https://github.com/OrdalieTech/foundry/tree/515832487e94d85bcaae55077dfef5e22f1bf53a/ordalie-study).
 
 ## Credits
 
