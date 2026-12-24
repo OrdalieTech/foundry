@@ -4,18 +4,18 @@ A serif for Ordalie’s titles and editorial pages, designed to sit next to Orda
 
 ## Use
 
-Install both [desktop files](fonts/ttf) and select **Ordalie Study 019**. For the web, serve the two [WOFF2 files](fonts/webfonts) and keep the license with them.
+Install both [desktop files](fonts/ttf) and select **Ordalie Study 020**. For the web, serve the two [WOFF2 files](fonts/webfonts) and keep the license with them.
 
 ```css
 @font-face {
   font-family: 'Ordalie Study';
-  src: url('fonts/webfonts/OrdalieStudy019-Variable.woff2') format('woff2');
+  src: url('fonts/webfonts/OrdalieStudy020-Variable.woff2') format('woff2');
   font-weight: 360 500;
   font-display: swap;
 }
 @font-face {
   font-family: 'Ordalie Study';
-  src: url('fonts/webfonts/OrdalieStudy019-Italic.woff2') format('woff2');
+  src: url('fonts/webfonts/OrdalieStudy020-Italic.woff2') format('woff2');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
@@ -24,13 +24,14 @@ Install both [desktop files](fonts/ttf) and select **Ordalie Study 019**. For th
 
 Start at 400 with normal kerning. Try −0.02em for titles and normal spacing for continuous reading. The upright also includes small caps and an optional Ordalie wordmark in `ss01`. Set the complete word in one text run to use it.
 
-## What changed in 0.019
+## What changed in 0.020
 
-- The tail of y, j and J is one continuous stroke into its ball.
-- Diagonals are straight, arches join their stems cleanly, and round letters and figures have even curves.
-- Glyph widths, kerning, vertical metrics and OpenType features are the same as in 0.018, so existing text does not reflow.
+- In the roman, straight stems, bowls and `a` leave more room before v, w and y, so `dy` and `ly` match the rest of the word.
+- Both styles are slightly tighter before x, and the italic before s.
+- Roman capitals with facing stems, as in MINISTÈRE, have a little more room.
+- The word space before j and J no longer looks closed in the roman.
 
-Version 0.019 was redrawn directly from the 0.018 outlines. The TTF files are its sources. The earlier files and their build script are in the [Git history](https://github.com/OrdalieTech/foundry/tree/515832487e94d85bcaae55077dfef5e22f1bf53a/ordalie-study).
+These are kerning changes only. Outlines, glyph widths and vertical metrics are the same as in 0.019, and a paragraph changes length by about 0.2% at most. The TTF files are the sources. Earlier files are in the [Git history](https://github.com/OrdalieTech/foundry/tree/754076e/ordalie-study).
 
 ## Credits
 

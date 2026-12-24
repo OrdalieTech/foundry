@@ -9,4 +9,4 @@ Two type families for Ordalie, with desktop fonts, web fonts and a license for e
 
 Use Study at 400 for titles and Sans for interface text. Both are distributed under the SIL Open Font License 1.1. See the [Study license](ordalie-study/OFL.txt) and the [Sans license](ordalie-sans/OFL.txt) for credits and reserved names.
 
-Study is at version 0.019, drawn from the 0.018 outlines. The Sans files are from Ordalie Sans 1.0, revision `97bf6abb381c6eb69d33b77aba897d36b94c27bf`.
+Study is at version 0.020, with the 0.019 outlines and more even letter spacing. The Sans files are from Ordalie Sans 1.0, revision `97bf6abb381c6eb69d33b77aba897d36b94c27bf`.
